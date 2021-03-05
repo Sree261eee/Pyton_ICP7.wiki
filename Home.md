@@ -42,4 +42,7 @@ Lemmatization is the process of grouping together the different inflected forms 
 (NER)is probably the first step towards information extraction that seeks to locate and classify named entities in text into pre-defined categories such as the names of persons.
 
 
+Here I have given video link: https://youtu.be/m-BykQ1euy8
+
+Thank You!!
 
