@@ -43,9 +43,3 @@ Lemmatization is the process of grouping together the different inflected forms 
 
 
 
- Pages 1
-Find a Page…
-ICP7
-Clone this wiki locally
-https://github.com/SumanthMedavarapu/pythonICP7.wiki.git
-
